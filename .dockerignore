@@ -1,0 +1,10 @@
+myvenv/
+.venv/
+__pycache__/
+*.pyc
+.git/
+.gitignore
+.ipynb_checkpoints/
+.pytest_cache/
+.env
+.DS_Store
